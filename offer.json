@@ -1,0 +1,18 @@
+{
+  "seller": {
+    "name": "AR_KIT (arketa)",
+    "registration": "ΑΜ ΤΕΕ (TEE reg. no.) 138762"
+  },
+  "currency": "EUR",
+  "tiers": {
+    "kit": {
+      "price": 990
+    },
+    "setup": {
+      "price": 4490
+    }
+  },
+  "checkoutUrl": null,
+  "siteUrl": "https://whybothercoding.github.io/oneos-demos",
+  "contactEmail": "ask@arketa.dev"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Veloce Commerce",
+  "label": "Live demo",
+  "theme": "dark",
+  "accent": "#ec4899",
+  "nav": [
+    ["Storefront", ["commerce-overview", "commerce-orders", "commerce-inventory"]],
+    ["System", ["prefs"]]
+  ],
+  "labels": {},
+  "modules": {}
+}

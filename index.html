@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OneOs — η επιχείρησή σας σε μία οθόνη, στον δικό σας server</title>
+  <meta name="description" content="Πίνακας ελέγχου για την επιχείρησή σας, στον δικό σας server. Δοκιμάστε τα demos. Το στήνουμε εμείς ή παίρνετε το κιτ.">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./apple-icon.png">
+  <link rel="preload" href="./fonts/google-sans-greek.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/google-sans-flex-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="./landing.css">
+  <noscript><style>.pv, #preview .section-head p, #lang-select, #theme-select { display: none !important; }</style></noscript>
+  <script>
+    try {
+      var t = localStorage.getItem('oneos-landing-theme');
+      if (t !== 'system' && t !== 'light' && t !== 'dark') t = 'light';
+      var resolved = t === 'system'
+        ? (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
+        : t;
+      document.documentElement.dataset.theme = resolved;
+      // the page is written in Greek: with another language saved, nothing shows until landing.js has changed it, or it would jump
+      if (localStorage.getItem('oneos-landing-lang') === 'en') {
+        document.documentElement.classList.add('translating');
+        setTimeout(function () { document.documentElement.classList.remove('translating'); }, 3000);
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="nav.skip">Μετάβαση στο περιεχόμενο</a>
+  <div class="wrap">
+    <header class="nav">
+      <div class="brand">
+        <a href="https://arketa.dev/" data-site="/">arketa<i>.</i></a>
+        <span>OneOs</span>
+      </div>
+      <div class="nav-actions">
+        <nav class="nav-links" aria-label="Ενότητες" data-i18n-aria="nav.sectionsAria">
+          <a class="nav-link" href="#demos" data-i18n="nav.demos">Demos</a>
+          <a class="nav-link" href="#preview" data-i18n="nav.preview">Δοκιμή</a>
+          <a class="nav-link" href="#licences" data-i18n="nav.licences">Τιμές</a>
+          <a class="nav-link" href="#faq" data-i18n="nav.faq">Ερωτήσεις</a>
+        </nav>
+        <a class="cta small" data-mail href="mailto:ask@arketa.dev?subject=OneOs%20%CE%B3%CE%B9%CE%B1%20%CF%84%CE%B7%CE%BD%20%CE%B5%CF%80%CE%B9%CF%87%CE%B5%CE%AF%CF%81%CE%B7%CF%83%CE%AE%20%CE%BC%CE%BF%CF%85&amp;body=%CE%A4%CE%B9%20%CE%BA%CE%AC%CE%BD%CE%B5%CE%B9%20%CE%B7%20%CE%B5%CF%80%CE%B9%CF%87%CE%B5%CE%AF%CF%81%CE%B7%CF%83%CE%AE%20%CE%BC%CE%BF%CF%85%3A%0A%0A%CE%A4%CE%B9%20%CF%80%CE%B1%CF%81%CE%B1%CE%BA%CE%BF%CE%BB%CE%BF%CF%85%CE%B8%CF%8E%20%CF%83%CE%AE%CE%BC%CE%B5%CF%81%CE%B1%3A%0A" data-i18n="contact.short">Επικοινωνία</a>
+        <select class="nav-select" id="lang-select" aria-label="Γλώσσα" data-i18n-aria="nav.langAria">
+          <option value="el">EL · Ελληνικά</option>
+          <option value="en">EN · English</option>
+        </select>
+        <select class="nav-select" id="theme-select" aria-label="Θέμα" data-i18n-aria="nav.themeAria">
+          <option value="system" data-i18n="theme.system">Σύστημα</option>
+          <option value="light" data-i18n="theme.light">Φωτεινό</option>
+          <option value="dark" data-i18n="theme.dark">Σκοτεινό</option>
+        </select>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+    <section class="hero">
+      <h1><span data-i18n="hero.h1">Η επιχείρησή σας σε μία οθόνη.</span> <span class="accent" data-i18n="hero.h1b">Στον δικό σας server.</span></h1>
+      <p data-i18n="hero.desc">Το OneOs είναι πρόγραμμα για την καθημερινή δουλειά: ραντεβού ή παραγγελίες, χρήματα και όσα θέλουν προσοχή. Με την εγκατάσταση, το συνδέουμε με τα συστήματά σας και το στήνουμε εμείς.</p>
+      <div class="cta-row">
+        <a class="cta" data-mail href="mailto:ask@arketa.dev?subject=OneOs%20%CE%B3%CE%B9%CE%B1%20%CF%84%CE%B7%CE%BD%20%CE%B5%CF%80%CE%B9%CF%87%CE%B5%CE%AF%CF%81%CE%B7%CF%83%CE%AE%20%CE%BC%CE%BF%CF%85&amp;body=%CE%A4%CE%B9%20%CE%BA%CE%AC%CE%BD%CE%B5%CE%B9%20%CE%B7%20%CE%B5%CF%80%CE%B9%CF%87%CE%B5%CE%AF%CF%81%CE%B7%CF%83%CE%AE%20%CE%BC%CE%BF%CF%85%3A%0A%0A%CE%A4%CE%B9%20%CF%80%CE%B1%CF%81%CE%B1%CE%BA%CE%BF%CE%BB%CE%BF%CF%85%CE%B8%CF%8E%20%CF%83%CE%AE%CE%BC%CE%B5%CF%81%CE%B1%3A%0A" data-i18n="contact.cta">Ρωτήστε για την επιχείρησή σας</a>
+        <a class="cta ghost" href="#demos" data-i18n="hero.cta">Δείτε τα demos ↓</a>
+        <span class="cta-note" data-i18n="hero.ctaNote">Δεδομένα δείγματος · χωρίς εγγραφή</span>
+      </div>
+    </section>
+
+    <section class="values" aria-label="Τι κερδίζετε" data-i18n-aria="val.aria">
+      <div class="value">
+        <b data-i18n="val.1.title">Η μέρα με μια ματιά</b>
+        <span data-i18n="val.1.desc">Ανοίγετε και βλέπετε τι γίνεται σήμερα, πόσα χρήματα μπήκαν και τι θέλει προσοχή.</span>
+      </div>
+      <div class="value">
+        <b data-i18n="val.2.title">Μένει δικό σας</b>
+        <span data-i18n="val.2.desc">Τρέχει σε δικό σας υπολογιστή ή server, όχι σε δικό μας cloud.</span>
+      </div>
+      <div class="value">
+        <b data-i18n="val.3.title">Ο καθένας βλέπει τα δικά του</b>
+        <span data-i18n="val.3.desc">Δικός του λογαριασμός, με τις σελίδες και τις ενέργειες που επιτρέπετε.</span>
+      </div>
+    </section>
+
+    <section id="demos">
+      <div class="section-head">
+        <div>
+          <h2 data-i18n="demos.h2">Βρείτε το πιο κοντινό στη δουλειά σας</h2>
+          <p data-i18n="demos.sub">Παραδείγματα με φανταστικά δεδομένα. Τα demos και το πρόγραμμα είναι στα αγγλικά· με την εγκατάσταση το παραλαμβάνετε στα ελληνικά.</p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card" style="--card-accent:#059669">
+          <a class="preview-frame" href="./clinic/" target="_blank" rel="noopener noreferrer" aria-label="Άνοιγμα του ζωντανού demo Medora Clinic" data-i18n-aria="card.clinic.open">
+            <div class="frame-bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="frame-url">clinic.oneos · Medora Clinic</span>
+            </div>
+            <div class="frame-img">
+              <img src="./previews/clinic.png" alt="Medora Clinic — οθόνη «Today» με μηνιαίες μπάρες χρέωσης και δείκτες υγείας της κλινικής" data-i18n-alt="card.clinic.alt" width="1440" height="960" loading="eager">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge" data-i18n="card.clinic.badge">Υγεία</span>
+            </div>
+            <h3>Medora Clinic</h3>
+            <p class="card-desc" data-i18n="card.clinic.desc">Η σημερινή σειρά αναμονής, ραντεβού και χρεώσεις.</p>
+            <a class="card-link" href="./clinic/" target="_blank" rel="noopener noreferrer"><span data-i18n="card.cta">Άνοιγμα demo</span><span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="card" style="--card-accent:#2563eb">
+          <a class="preview-frame" href="./hospitality/" target="_blank" rel="noopener noreferrer" aria-label="Άνοιγμα του ζωντανού demo Aegean Stay Ops" data-i18n-aria="card.hospitality.open">
+            <div class="frame-bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="frame-url">hospitality.oneos · Aegean Stay Ops</span>
+            </div>
+            <div class="frame-img">
+              <img src="./previews/hospitality.png" alt="Aegean Stay Ops — ζωντανή οθόνη Επισκόπησης με μπάρες εσόδων ανά κανάλι, γράφημα μεριδίων και δείκτες ετοιμότητας" data-i18n-alt="card.hospitality.alt" width="1440" height="960" loading="eager">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge" data-i18n="card.hospitality.badge">Φιλοξενία</span>
+            </div>
+            <h3>Aegean Stay Ops</h3>
+            <p class="card-desc" data-i18n="card.hospitality.desc">Κρατήσεις, καθαριότητα και έσοδα για δωμάτια και βίλες.</p>
+            <a class="card-link" href="./hospitality/" target="_blank" rel="noopener noreferrer"><span data-i18n="card.cta">Άνοιγμα demo</span><span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="card" style="--card-accent:#f59e0b">
+          <a class="preview-frame" href="./real-estate/" target="_blank" rel="noopener noreferrer" aria-label="Άνοιγμα του ζωντανού demo Meridian Estates" data-i18n-aria="card.realEstate.open">
+            <div class="frame-bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="frame-url">real-estate.oneos · Meridian Estates</span>
+            </div>
+            <div class="frame-img">
+              <img src="./previews/real-estate.png" alt="Meridian Estates — ζωντανή οθόνη Επισκόπησης με μπάρες από αιτήματα ως κλεισίματα, δακτύλιο ανά περιοχή και δείκτες pipeline" data-i18n-alt="card.realEstate.alt" width="1440" height="960" loading="lazy">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge" data-i18n="card.realEstate.badge">Ακίνητα</span>
+            </div>
+            <h3>Meridian Estates</h3>
+            <p class="card-desc" data-i18n="card.realEstate.desc">Ακίνητα, αγοραστές και υποδείξεις.</p>
+            <a class="card-link" href="./real-estate/" target="_blank" rel="noopener noreferrer"><span data-i18n="card.cta">Άνοιγμα demo</span><span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="card" style="--card-accent:#7c3aed">
+          <a class="preview-frame" href="./accounting/" target="_blank" rel="noopener noreferrer" aria-label="Άνοιγμα του ζωντανού demo Krono Advisory" data-i18n-aria="card.accounting.open">
+            <div class="frame-bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="frame-url">accounting.oneos · Krono Advisory</span>
+            </div>
+            <div class="frame-img">
+              <img src="./previews/accounting.png" alt="Krono Advisory — οθόνη προθεσμιών με γράφημα υποβολών ανά ημέρα και μπάρες μηνιαίων πάγιων αμοιβών" data-i18n-alt="card.accounting.alt" width="1440" height="960" loading="lazy">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge" data-i18n="card.accounting.badge">Λογιστική</span>
+            </div>
+            <h3>Krono Advisory</h3>
+            <p class="card-desc" data-i18n="card.accounting.desc">Προθεσμίες, έγγραφα πελατών και πάγιες αμοιβές.</p>
+            <a class="card-link" href="./accounting/" target="_blank" rel="noopener noreferrer"><span data-i18n="card.cta">Άνοιγμα demo</span><span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="card" style="--card-accent:#06b6d4">
+          <a class="preview-frame" href="./field-ops/" target="_blank" rel="noopener noreferrer" aria-label="Άνοιγμα του ζωντανού demo Helios Field Ops" data-i18n-aria="card.fieldOps.open">
+            <div class="frame-bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="frame-url">field-ops.oneos · Helios Field Ops</span>
+            </div>
+            <div class="frame-img">
+              <img src="./previews/field-ops.png" alt="Helios Field Ops — οθόνη αποστολών με γράφημα εργασιών ανά ημέρα και μηνιαίες μπάρες SLA" data-i18n-alt="card.fieldOps.alt" width="1440" height="960" loading="lazy">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge" data-i18n="card.fieldOps.badge">Τεχνικά Συνεργεία</span>
+            </div>
+            <h3>Helios Field Ops</h3>
+            <p class="card-desc" data-i18n="card.fieldOps.desc">Εργασίες, συνεργεία και χάρτης εγκαταστάσεων.</p>
+            <a class="card-link" href="./field-ops/" target="_blank" rel="noopener noreferrer"><span data-i18n="card.cta">Άνοιγμα demo</span><span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="card" style="--card-accent:#ec4899">
+          <a class="preview-frame" href="./commerce/" target="_blank" rel="noopener noreferrer" aria-label="Άνοιγμα του ζωντανού demo Veloce Commerce" data-i18n-aria="card.commerce.open">
+            <div class="frame-bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="frame-url">commerce.oneos · Veloce Commerce</span>
+            </div>
+            <div class="frame-img">
+              <img src="./previews/commerce.png" alt="Veloce Commerce — ζωντανή οθόνη Επισκόπησης με καμπύλη εσόδων 30 ημερών, δείκτες εκτέλεσης και μπάρες παραγγελιών ανά κανάλι" data-i18n-alt="card.commerce.alt" width="1440" height="960" loading="lazy">
+            </div>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge" data-i18n="card.commerce.badge">Ηλεκτρονικό Εμπόριο</span>
+            </div>
+            <h3>Veloce Commerce</h3>
+            <p class="card-desc" data-i18n="card.commerce.desc">Παραγγελίες, απόθεμα και έσοδα.</p>
+            <a class="card-link" href="./commerce/" target="_blank" rel="noopener noreferrer"><span data-i18n="card.cta">Άνοιγμα demo</span><span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="preview" class="block" aria-labelledby="preview-h">
+      <div class="section-head">
+        <h2 id="preview-h" data-i18n="preview.h2">Δοκιμάστε το εδώ</h2>
+        <p data-i18n="preview.sub">Πραγματικό demo με δεδομένα δείγματος. Οι επιλογές σας μένουν στο πρόγραμμα περιήγησής σας.</p>
+      </div>
+      <noscript><p class="pv-note" data-noscript="preview.noscript">Η ζωντανή προεπισκόπηση χρειάζεται JavaScript, όπως και τα demos. · The live preview needs JavaScript, and so do the demos.<br><a href="./clinic/">Medora Clinic</a> · <a href="./hospitality/">Aegean Stay Ops</a> · <a href="./real-estate/">Meridian Estates</a> · <a href="./accounting/">Krono Advisory</a> · <a href="./field-ops/">Helios Field Ops</a> · <a href="./commerce/">Veloce Commerce</a></p></noscript>
+      <div class="pv">
+        <div class="pv-controls">
+          <div class="pv-group" role="group" aria-labelledby="pv-l-demo">
+            <span class="pv-label" id="pv-l-demo" data-i18n="preview.demo">Demo</span>
+            <div class="pv-row">
+              <button type="button" class="chip" data-demo="clinic" aria-pressed="true">Medora Clinic</button>
+              <button type="button" class="chip" data-demo="hospitality" aria-pressed="false">Aegean Stay Ops</button>
+              <button type="button" class="chip" data-demo="real-estate" aria-pressed="false">Meridian Estates</button>
+              <button type="button" class="chip" data-demo="accounting" aria-pressed="false">Krono Advisory</button>
+              <button type="button" class="chip" data-demo="field-ops" aria-pressed="false">Helios Field Ops</button>
+              <button type="button" class="chip" data-demo="commerce" aria-pressed="false">Veloce Commerce</button>
+            </div>
+          </div>
+          <div class="pv-group" role="group" aria-labelledby="pv-l-theme">
+            <span class="pv-label" id="pv-l-theme" data-i18n="preview.theme">Θέμα</span>
+            <div class="pv-row">
+              <button type="button" class="chip" data-theme-pick="dark" aria-pressed="false" data-i18n="theme.dark">Σκοτεινό</button>
+              <button type="button" class="chip" data-theme-pick="light" aria-pressed="false" data-i18n="theme.light">Φωτεινό</button>
+            </div>
+          </div>
+          <div class="pv-row pv-actions">
+            <a class="chip" id="pv-open" href="./clinic/" target="_blank" rel="noopener" data-i18n="preview.open">Άνοιγμα σε νέα καρτέλα ↗</a>
+          </div>
+        </div>
+        <details class="pv-more">
+          <summary data-i18n="preview.more">Αλλάξτε την εμφάνιση</summary>
+          <div class="pv-controls">
+          <div class="pv-group" role="group" aria-labelledby="pv-l-accent">
+            <span class="pv-label" id="pv-l-accent" data-i18n="preview.accent">Χρώμα έμφασης</span>
+            <div class="pv-row" id="pv-accents"></div>
+          </div>
+          <div class="pv-group" role="group" aria-labelledby="pv-l-style">
+            <span class="pv-label" id="pv-l-style" data-i18n="preview.style">Στυλ γραφήματος</span>
+            <div class="pv-row" id="pv-styles"></div>
+          </div>
+          <div class="pv-group" role="group" aria-labelledby="pv-l-size">
+            <span class="pv-label" id="pv-l-size" data-i18n="preview.size">Πλάτος οθόνης</span>
+            <div class="pv-row">
+              <button type="button" class="chip" data-size="1440" aria-pressed="true">1440</button>
+              <button type="button" class="chip" data-size="1024" aria-pressed="false">1024</button>
+              <button type="button" class="chip" data-size="390" aria-pressed="false">390</button>
+            </div>
+          </div>
+            <button type="button" class="chip" id="pv-reset" data-i18n="preview.reset">Επαναφορά του demo</button>
+          </div>
+        </details>
+        <p class="pv-note" id="pv-note" role="status"></p>
+        <div class="pv-stage" id="pv-stage">
+          <div class="pv-map" id="pv-map" hidden>
+            <p data-i18n="preview.map.notice">Ο χάρτης έρχεται από το OpenStreetMap: όταν φορτωθεί, η διεύθυνση IP σας φτάνει στους διακομιστές του.</p>
+            <button type="button" class="chip" id="pv-map-load" data-i18n="preview.map.load">Φόρτωση του χάρτη</button>
+          </div>
+          <div class="pv-frame" id="pv-frame-box">
+            <iframe id="pv-frame" title="Ζωντανό demo του OneOs" data-i18n-title="preview.frameTitle" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="licences" class="block" aria-labelledby="lic-h">
+      <div class="section-head">
+        <h2 id="lic-h" data-i18n="lic.h2">Τιμές</h2>
+        <p data-i18n="lic.sub">Εφάπαξ πληρωμή σε ευρώ, με ΦΠΑ, με γραπτό συμβόλαιο.</p>
+      </div>
+      <div class="tiers">
+        <article class="tier tier-setup">
+          <h3 data-i18n="lic.setup.t">Εγκατάσταση</h3>
+          <p class="tier-for" data-i18n="lic.setup.d">Για όσους θέλουν απλώς να δουλεύει.</p>
+          <ul class="ticks">
+            <li data-i18n="lic.setup.1">Το εγκαθιστούμε και το στήνουμε εμείς</li>
+            <li data-i18n="lic.setup.2">Σύνδεση με τα συστήματά σας</li>
+            <li data-i18n="lic.setup.3">Σελίδες και λογαριασμοί για την ομάδα σας</li>
+            <li data-i18n="lic.setup.4">Παραδίδεται στα ελληνικά</li>
+            <li data-i18n="lic.setup.5">Ο πλήρης πηγαίος κώδικας</li>
+            <li data-i18n="lic.setup.6">Ό,τι χρειάζεται η περίπτωσή σας, συμφωνημένο γραπτά</li>
+          </ul>
+          <p class="price" data-price="setup">4.490 €</p>
+          <a class="cta buy" data-checkout hidden href="#" rel="noopener" data-i18n="lic.buy">Αγορά</a>
+          <a class="cta" data-mail href="mailto:ask@arketa.dev?subject=OneOs%20%CE%B3%CE%B9%CE%B1%20%CF%84%CE%B7%CE%BD%20%CE%B5%CF%80%CE%B9%CF%87%CE%B5%CE%AF%CF%81%CE%B7%CF%83%CE%AE%20%CE%BC%CE%BF%CF%85&amp;body=%CE%A4%CE%B9%20%CE%BA%CE%AC%CE%BD%CE%B5%CE%B9%20%CE%B7%20%CE%B5%CF%80%CE%B9%CF%87%CE%B5%CE%AF%CF%81%CE%B7%CF%83%CE%AE%20%CE%BC%CE%BF%CF%85%3A%0A%0A%CE%A4%CE%B9%20%CF%80%CE%B1%CF%81%CE%B1%CE%BA%CE%BF%CE%BB%CE%BF%CF%85%CE%B8%CF%8E%20%CF%83%CE%AE%CE%BC%CE%B5%CF%81%CE%B1%3A%0A" data-i18n="contact.cta">Ρωτήστε για την επιχείρησή σας</a>
+        </article>
+        <article class="tier">
+          <h3 data-i18n="lic.kit.t">Κιτ</h3>
+          <p class="tier-for" data-i18n="lic.kit.d">Έχετε δικό σας προγραμματιστή;</p>
+          <ul class="ticks">
+            <li data-i18n="lic.kit.1">Ο πλήρης πηγαίος κώδικας, στα αγγλικά</li>
+            <li data-i18n="lic.kit.2">Τεκμηρίωση</li>
+            <li data-i18n="lic.kit.3">Πρόσβαση στις ενημερώσεις</li>
+            <li data-i18n="lic.kit.4">Για τη δική σας επιχείρηση</li>
+          </ul>
+          <p class="price" data-price="kit">990 €</p>
+          <a class="cta buy" data-checkout hidden href="#" rel="noopener" data-i18n="lic.buy">Αγορά</a>
+          <a class="cta ghost" data-mail href="mailto:ask@arketa.dev?subject=OneOs%20%CE%B3%CE%B9%CE%B1%20%CF%84%CE%B7%CE%BD%20%CE%B5%CF%80%CE%B9%CF%87%CE%B5%CE%AF%CF%81%CE%B7%CF%83%CE%AE%20%CE%BC%CE%BF%CF%85&amp;body=%CE%A4%CE%B9%20%CE%BA%CE%AC%CE%BD%CE%B5%CE%B9%20%CE%B7%20%CE%B5%CF%80%CE%B9%CF%87%CE%B5%CE%AF%CF%81%CE%B7%CF%83%CE%AE%20%CE%BC%CE%BF%CF%85%3A%0A%0A%CE%A4%CE%B9%20%CF%80%CE%B1%CF%81%CE%B1%CE%BA%CE%BF%CE%BB%CE%BF%CF%85%CE%B8%CF%8E%20%CF%83%CE%AE%CE%BC%CE%B5%CF%81%CE%B1%3A%0A" data-i18n="contact.cta">Ρωτήστε για την επιχείρησή σας</a>
+        </article>
+      </div>
+      <p class="fine" data-i18n="contact.note">Στείλτε δύο γραμμές: τι κάνετε και τι παρακολουθείτε σήμερα.</p>
+    </section>
+
+    <section id="faq" class="block" aria-labelledby="faq-h">
+      <div class="section-head">
+        <h2 id="faq-h" data-i18n="faq.h2">Ερωτήσεις</h2>
+      </div>
+      <div class="faq">
+        <details><summary data-i18n="faq.1.q">Πρέπει να έχω τεχνικές γνώσεις;</summary><p data-i18n="faq.1.a">Όχι με την εγκατάσταση: το στήνουμε εμείς. Το κιτ θέλει προγραμματιστή.</p></details>
+        <details><summary data-i18n="faq.6.q">Συνδέεται με το πρόγραμμα που χρησιμοποιώ;</summary><p data-i18n="faq.6.a">Πείτε μας ποιο είναι. Τι θα συνδεθεί το συμφωνούμε γραπτά.</p></details>
+        <details><summary data-i18n="faq.2.q">Τι χρειάζεται για να τρέξει;</summary><p data-i18n="faq.2.a">Έναν υπολογιστή ή server που μένει ανοιχτός, με Linux ή macOS (όχι ακόμη Windows) και Docker. Για πρόσβαση από το διαδίκτυο χρειάζεται και διεύθυνση (domain).</p></details>
+        <details><summary data-i18n="faq.3.q">Πώς γίνονται οι ενημερώσεις;</summary><p data-i18n="faq.3.a">Με το κουμπί «Update now», όπου το επιτρέπει η εγκατάσταση· αλλιώς η νέα έκδοση περνά στο δικό σας αντίγραφο του κώδικα. Οι μεγάλες αναβαθμίσεις εγκαθίστανται χωριστά. Το κόστος των επόμενων εκδόσεων γράφεται στο συμβόλαιό σας.</p></details>
+        <details><summary data-i18n="faq.4.q">Επιστροφές και υποστήριξη;</summary><p data-i18n="faq.4.a">Γράφονται στο συμβόλαιό σας.</p></details>
+        <details><summary data-i18n="faq.5.q">Τι γίνεται με τα δεδομένα και το GDPR;</summary><p data-i18n="faq.5.a">Τα δεδομένα της επιχείρησής σας μένουν στον server σας. Αν μας γράψετε, χρησιμοποιούμε το email σας για να σας απαντήσουμε.</p></details>
+      </div>
+    </section>
+    </main>
+
+    <footer class="footer">
+      <div class="foot-top">
+        <div class="seller" id="seller"><b data-i18n="seller.h">Επικοινωνία</b> <span id="seller-text"></span> <a id="seller-mail" href="mailto:ask@arketa.dev">ask@arketa.dev</a></div>
+        <nav class="foot-links" aria-label="Νομικά" data-i18n-aria="footer.legalAria">
+          <a href="https://arketa.dev/privacy-policy" data-site="/privacy-policy" data-i18n="footer.policy">Πολιτική Απορρήτου</a>
+        </nav>
+      </div>
+      <p data-i18n="footer.privacy">Χωρίς trackers και cookies. Η σελίδα φιλοξενείται στο GitHub Pages, που λαμβάνει τη διεύθυνση IP σας. Ο χάρτης του OpenStreetMap φορτώνεται μόνο αφού πατήσετε «Φόρτωση του χάρτη» ή ανοίξετε demo με χάρτη. Στο πρόγραμμα περιήγησής σας μένουν η γλώσσα, το θέμα, οι επιλογές της προεπισκόπησης και οι ρυθμίσεις του demo (oneos-branding, συμπτυγμένη πλευρική στήλη).</p>
+      <p data-i18n="lic.note">Όλα τα δικαιώματα διατηρούνται: η χρήση γίνεται μόνο με γραπτό συμβόλαιο. Έργα για πελάτες και μεταπώληση χρειάζονται γραπτή συμφωνία.</p>
+      <p class="foot-end"><span data-i18n="footer.copy">© 2026 arketa.</span><span data-i18n="footer.disclaimer">Τα demos χρησιμοποιούν φανταστικά δεδομένα.</span></p>
+    </footer>
+  </div>
+
+  <script src="./landing-more.js"></script>
+  <script src="./landing.js" defer></script>
+  <script src="./preview.js" defer></script>
+</body>
+</html>
