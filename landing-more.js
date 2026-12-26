@@ -4,7 +4,7 @@ window.ONEOS_MORE = {
   el: {
     'data.h2': 'Δείτε τι στέλνουν οι αυτοματισμοί σας',
     'data.sub': 'Πληρωμές, αιτήματα, κρατήσεις και παραγγελίες σε πίνακα, σύνολα και γράφημα. Τα πεδία τα διαλέγετε από το πρόγραμμα περιήγησης, χωρίς κώδικα.',
-    'data.alt': 'Η σελίδα «Δεδομένα»: πλήθος και άθροισμα πληρωμών με τη μεταβολή σε σχέση με την προηγούμενη περίοδο, γράφημα ανά ημέρα και πίνακας',
+    'data.alt': 'Η σελίδα «Δεδομένα»: πλήθος και άθροισμα πληρωμών με τη μεταβολή σε σχέση με την προηγούμενη περίοδο και γράφημα ανά ημέρα',
     'data.note': 'Η πραγματική σελίδα του προγράμματος, με φανταστικά δεδομένα. Χρειάζεται λογισμικό ή αυτοματισμό (π.χ. n8n) που στέλνει κάθε εγγραφή σε μια διεύθυνση ως απλό (επίπεδο) JSON με τύπο (type) και κωδικό (id). Τα webhooks υπηρεσιών όπως το Stripe πρέπει πρώτα να μετατραπούν. Το OneOs χρειάζεται επίσης δικό σας server που μένει πάντα ανοιχτός, με διεύθυνση στο διαδίκτυο (HTTPS). Οι εγγραφές μένουν σε αυτόν τον server.',
     'nav.skip': 'Μετάβαση στο περιεχόμενο',
     'nav.sectionsAria': 'Ενότητες',
@@ -98,7 +98,7 @@ window.ONEOS_MORE = {
   en: {
     'data.h2': 'See what your automations send',
     'data.sub': 'Payments, enquiries, bookings and orders as a table, figures and a chart. You pick the fields in the browser, without code.',
-    'data.alt': 'The Data page: number and sum of payments with the change on the period before, a bar chart by day and a table',
+    'data.alt': 'The Data page: number and sum of payments with the change on the period before and a bar chart by day',
     'data.note': 'The program’s real page, with made-up data. It needs software or an automation (such as n8n) that sends each record to an address as simple (flat) JSON with a type and an id. The raw webhooks of services such as Stripe have to be converted first. OneOs also needs your own always-on server with a web address (HTTPS). The records stay on that server.',
     'nav.skip': 'Skip to content',
     'nav.sectionsAria': 'Sections',

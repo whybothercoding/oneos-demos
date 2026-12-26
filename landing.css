@@ -407,6 +407,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .fine { color: var(--mute); font-size: 13px; max-width: 80ch; margin: 12px 0 0; }
 
 /* the Data page picture, in the page's language */
+#data .fine { max-width: none; }
 .data-shot { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--solid); }
 .data-shot img { display: block; width: 100%; height: auto; }
 html:not([lang="en"]) .data-shot .shot-en, html[lang="en"] .data-shot .shot-el { display: none; }
@@ -509,6 +510,7 @@ html:not([lang="en"]) .data-shot .shot-en, html[lang="en"] .data-shot .shot-el {
 .footer { margin-top: 56px; border-top: 1px solid var(--line); color: var(--mute); font-size: 12.5px; }
 .foot-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px; padding: 12px 0; border-bottom: 1px solid var(--line); margin-bottom: 16px; }
 .seller { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; color: var(--ink); font-size: 14px; }
+#seller-text:not(:empty)::after { content: " ·"; }
 .seller a, .foot-links a { display: inline-flex; align-items: center; min-height: 36px; }
 .foot-links { display: flex; flex-wrap: wrap; gap: 4px 24px; font: 13px var(--mono); }
 .foot-links a { color: var(--ink); text-decoration: none; }
