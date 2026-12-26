@@ -62,7 +62,7 @@
       <p data-i18n="hero.desc">Το OneOs είναι πρόγραμμα για την καθημερινή δουλειά: ραντεβού ή παραγγελίες, χρήματα και όσα θέλουν προσοχή. Με την εγκατάσταση, το συνδέουμε με τα συστήματά σας και το στήνουμε εμείς.</p>
       <div class="cta-row">
         <a class="cta" data-mail href="mailto:ask@arketa.dev?subject=OneOs%20%CE%B3%CE%B9%CE%B1%20%CF%84%CE%B7%CE%BD%20%CE%B5%CF%80%CE%B9%CF%87%CE%B5%CE%AF%CF%81%CE%B7%CF%83%CE%AE%20%CE%BC%CE%BF%CF%85&amp;body=%CE%A4%CE%B9%20%CE%BA%CE%AC%CE%BD%CE%B5%CE%B9%20%CE%B7%20%CE%B5%CF%80%CE%B9%CF%87%CE%B5%CE%AF%CF%81%CE%B7%CF%83%CE%AE%20%CE%BC%CE%BF%CF%85%3A%0A%0A%CE%A4%CE%B9%20%CF%80%CE%B1%CF%81%CE%B1%CE%BA%CE%BF%CE%BB%CE%BF%CF%85%CE%B8%CF%8E%20%CF%83%CE%AE%CE%BC%CE%B5%CF%81%CE%B1%3A%0A" data-i18n="contact.cta">Ρωτήστε για την επιχείρησή σας</a>
-        <a class="cta ghost" href="#demos" data-i18n="hero.cta">Δείτε τα demos ↓</a>
+        <a class="cta ghost" href="#demos" data-i18n="hero.cta">Δείτε τα demos</a>
         <span class="cta-note" data-i18n="hero.ctaNote">Δεδομένα δείγματος · χωρίς εγγραφή</span>
       </div>
     </section>
@@ -278,6 +278,18 @@
       </div>
     </section>
 
+    <section id="data" class="block" aria-labelledby="data-h">
+      <div class="section-head">
+        <h2 id="data-h" data-i18n="data.h2">Δείτε τι στέλνουν οι αυτοματισμοί σας</h2>
+        <p data-i18n="data.sub">Πληρωμές, αιτήματα, κρατήσεις και παραγγελίες σε πίνακα, σύνολα και γράφημα. Τα πεδία τα διαλέγετε από το πρόγραμμα περιήγησης, χωρίς κώδικα.</p>
+      </div>
+      <div class="data-shot">
+        <picture><source media="(max-width: 600px)" srcset="./previews/data-el-phone.png" width="780" height="1470"><img class="shot-el" src="./previews/data-el.png" alt="Η σελίδα «Δεδομένα»: πλήθος και άθροισμα πληρωμών με τη μεταβολή σε σχέση με την προηγούμενη περίοδο, γράφημα ανά ημέρα και πίνακας" data-i18n-alt="data.alt" width="1440" height="1320" loading="lazy"></picture>
+        <picture><source media="(max-width: 600px)" srcset="./previews/data-en-phone.png" width="780" height="1374"><img class="shot-en" src="./previews/data-en.png" alt="Η σελίδα «Δεδομένα»: πλήθος και άθροισμα πληρωμών με τη μεταβολή σε σχέση με την προηγούμενη περίοδο, γράφημα ανά ημέρα και πίνακας" data-i18n-alt="data.alt" width="1440" height="1320" loading="lazy"></picture>
+      </div>
+      <p class="fine" data-i18n="data.note">Η πραγματική σελίδα του προγράμματος, με φανταστικά δεδομένα. Χρειάζεται λογισμικό ή αυτοματισμό (π.χ. n8n) που στέλνει κάθε εγγραφή σε μια διεύθυνση ως απλό (επίπεδο) JSON με τύπο (type) και κωδικό (id). Τα webhooks υπηρεσιών όπως το Stripe πρέπει πρώτα να μετατραπούν. Το OneOs χρειάζεται επίσης δικό σας server που μένει πάντα ανοιχτός, με διεύθυνση στο διαδίκτυο (HTTPS). Οι εγγραφές μένουν σε αυτόν τον server.</p>
+    </section>
+
     <section id="licences" class="block" aria-labelledby="lic-h">
       <div class="section-head">
         <h2 id="lic-h" data-i18n="lic.h2">Τιμές</h2>
@@ -340,7 +352,7 @@
       </div>
       <p data-i18n="footer.privacy">Χωρίς trackers και cookies. Η σελίδα φιλοξενείται στο GitHub Pages, που λαμβάνει τη διεύθυνση IP σας. Ο χάρτης του OpenStreetMap φορτώνεται μόνο αφού πατήσετε «Φόρτωση του χάρτη» ή ανοίξετε demo με χάρτη. Στο πρόγραμμα περιήγησής σας μένουν η γλώσσα, το θέμα, οι επιλογές της προεπισκόπησης και οι ρυθμίσεις του demo (oneos-branding, συμπτυγμένη πλευρική στήλη).</p>
       <p data-i18n="lic.note">Όλα τα δικαιώματα διατηρούνται: η χρήση γίνεται μόνο με γραπτό συμβόλαιο. Έργα για πελάτες και μεταπώληση χρειάζονται γραπτή συμφωνία.</p>
-      <p class="foot-end"><span data-i18n="footer.copy">© 2026 arketa.</span><span data-i18n="footer.disclaimer">Τα demos χρησιμοποιούν φανταστικά δεδομένα.</span></p>
+      <p class="foot-end"><span data-i18n="footer.copy">© 2026 arketa</span><span data-i18n="footer.disclaimer">Τα demos χρησιμοποιούν φανταστικά δεδομένα.</span></p>
     </footer>
   </div>
 
