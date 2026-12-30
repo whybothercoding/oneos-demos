@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OneOs — η επιχείρησή σας σε μία οθόνη, στον δικό σας server</title>
+  <title>OneOs — η επιχείρησή σας σε ένα μέρος, στον δικό σας server</title>
   <meta name="description" content="Πίνακας ελέγχου για την επιχείρησή σας, στον δικό σας server. Δοκιμάστε τα demos. Το στήνουμε και το φροντίζουμε εμείς.">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./apple-icon.png">
@@ -58,8 +58,8 @@
 
     <main id="main" tabindex="-1">
     <section class="hero">
-      <h1><span data-i18n="hero.h1">Η επιχείρησή σας σε μία οθόνη.</span> <span class="accent" data-i18n="hero.h1b">Στον δικό σας server.</span></h1>
-      <p data-i18n="hero.desc">Το OneOs συγκεντρώνει σε μία οθόνη τα νούμερα από τα εργαλεία που ήδη χρησιμοποιείτε: πληρωμές, κρατήσεις, παραγγελίες. Διαλέγετε και συνδυάζετε όσα χρειάζεται η δουλειά σας. Το εγκαθιστούμε, το συνδέουμε και το φροντίζουμε εμείς.</p>
+      <h1><span data-i18n="hero.h1">Η επιχείρησή σας σε ένα μέρος.</span> <span class="accent" data-i18n="hero.h1b">Στον δικό σας server.</span></h1>
+      <p data-i18n="hero.desc">Το OneOs συγκεντρώνει σε ένα μέρος τα νούμερα από τα εργαλεία που ήδη χρησιμοποιείτε: πληρωμές, κρατήσεις, παραγγελίες. Διαλέγετε και συνδυάζετε όσα χρειάζεται η δουλειά σας. Το εγκαθιστούμε, το συνδέουμε και το φροντίζουμε εμείς.</p>
       <div class="cta-row">
         <a class="cta" data-mail href="mailto:ask@arketa.dev?subject=OneOs%20%CE%B3%CE%B9%CE%B1%20%CF%84%CE%B7%CE%BD%20%CE%B5%CF%80%CE%B9%CF%87%CE%B5%CE%AF%CF%81%CE%B7%CF%83%CE%AE%20%CE%BC%CE%BF%CF%85&amp;body=%CE%A4%CE%B9%20%CE%BA%CE%AC%CE%BD%CE%B5%CE%B9%20%CE%B7%20%CE%B5%CF%80%CE%B9%CF%87%CE%B5%CE%AF%CF%81%CE%B7%CF%83%CE%AE%20%CE%BC%CE%BF%CF%85%3A%0A%0A%CE%A4%CE%B9%20%CF%80%CE%B1%CF%81%CE%B1%CE%BA%CE%BF%CE%BB%CE%BF%CF%85%CE%B8%CF%8E%20%CF%83%CE%AE%CE%BC%CE%B5%CF%81%CE%B1%3A%0A" data-i18n="contact.cta">Ρωτήστε για την επιχείρησή σας</a>
         <a class="cta ghost" href="#demos" data-i18n="hero.cta">Δείτε τα demos</a>
@@ -74,7 +74,7 @@
       </div>
       <div class="value">
         <b data-i18n="val.2.title">Μένει δικό σας</b>
-        <span data-i18n="val.2.desc">Τρέχει σε δικό σας υπολογιστή ή server, όχι σε δικό μας cloud.</span>
+        <span data-i18n="val.2.desc">Τρέχει σε δικό σας cloud server, όχι σε δικό μας cloud.</span>
       </div>
       <div class="value">
         <b data-i18n="val.3.title">Ο καθένας βλέπει τα δικά του</b>
@@ -287,7 +287,7 @@
         <picture><source media="(max-width: 600px)" srcset="./previews/data-el-phone.png" width="780" height="1470"><img class="shot-el" src="./previews/data-el.png" alt="Η σελίδα «Δεδομένα»: πλήθος και άθροισμα πληρωμών με τη μεταβολή σε σχέση με την προηγούμενη περίοδο και γράφημα ανά ημέρα" data-i18n-alt="data.alt" width="1440" height="960" loading="lazy"></picture>
         <picture><source media="(max-width: 600px)" srcset="./previews/data-en-phone.png" width="780" height="1374"><img class="shot-en" src="./previews/data-en.png" alt="Η σελίδα «Δεδομένα»: πλήθος και άθροισμα πληρωμών με τη μεταβολή σε σχέση με την προηγούμενη περίοδο και γράφημα ανά ημέρα" data-i18n-alt="data.alt" width="1440" height="960" loading="lazy"></picture>
       </div>
-      <p class="fine" data-i18n="data.note">Η πραγματική σελίδα του προγράμματος, με φανταστικά δεδομένα. Χρειάζεται λογισμικό ή αυτοματισμό (π.χ. n8n) που στέλνει κάθε εγγραφή σε μια διεύθυνση ως απλό (επίπεδο) JSON με τύπο (type) και κωδικό (id). Τα webhooks υπηρεσιών όπως το Stripe πρέπει πρώτα να μετατραπούν. Τα δεδομένα που στέλνουν οι διαδικτυακές υπηρεσίες χρειάζονται δικό σας cloud server που μένει πάντα ανοιχτός, με διεύθυνση στο διαδίκτυο (HTTPS), με Linux ή macOS (όχι ακόμη Windows) και Docker. Μια εγκατάσταση στο γραφείο σας λειτουργεί χωρίς αυτά τα δεδομένα. Οι εγγραφές μένουν σε αυτόν τον server.</p>
+      <p class="fine" data-i18n="data.note">Η πραγματική σελίδα του προγράμματος, με φανταστικά δεδομένα. Χρειάζεται λογισμικό ή αυτοματισμό (π.χ. n8n) που στέλνει κάθε εγγραφή σε μια διεύθυνση ως απλό (επίπεδο) JSON με τύπο (type) και κωδικό (id). Τα webhooks υπηρεσιών όπως το Stripe πρέπει πρώτα να μετατραπούν. Τρέχει σε δικό σας cloud server που μένει πάντα ανοιχτός, με διεύθυνση στο διαδίκτυο (HTTPS), όπου το εγκαθιστούμε εμείς. Οι εγγραφές μένουν σε αυτόν τον server.</p>
     </section>
 
     <section id="licences" class="block" aria-labelledby="lic-h">
@@ -300,14 +300,14 @@
           <h3 data-i18n="lic.setup.t">Εγκατάσταση</h3>
           <p class="tier-for" data-i18n="lic.setup.d">Για όσους θέλουν απλώς να δουλεύει.</p>
           <ul class="ticks">
-            <li data-i18n="lic.setup.1">Το εγκαθιστούμε και το στήνουμε εμείς</li>
+            <li data-i18n="lic.setup.1">Το εγκαθιστούμε στον δικό σας cloud server και το στήνουμε εμείς</li>
             <li data-i18n="lic.setup.2">Σύνδεση με τα συστήματά σας</li>
             <li data-i18n="lic.setup.3">Σελίδες και λογαριασμοί για την ομάδα σας</li>
             <li data-i18n="lic.setup.4">Παραδίδεται στα ελληνικά</li>
             <li data-i18n="lic.setup.6">Οι συνδέσεις που καλύπτονται, καταγεγραμμένες γραπτά</li>
           </ul>
           <p class="price" data-price="setup">1.490 €</p>
-          <p class="fine" data-i18n="lic.setup.care">Μετά, 99 € τον μήνα για τη φροντίδα: ενημερώσεις της εφαρμογής και συντήρηση των συνδέσεων. Χωρίς ΦΠΑ.</p>
+          <p class="fine" data-i18n="lic.setup.care">Μετά, 99 € τον μήνα για τη φροντίδα: ενημερώσεις της εφαρμογής και συντήρηση των συνδέσεων. Χωρίς ΦΠΑ. Ο cloud server δεν περιλαμβάνεται σε καμία από τις δύο τιμές: ο πάροχός του σας χρεώνει απευθείας, στον δικό σας λογαριασμό.</p>
           <a class="cta buy" data-checkout hidden href="#" rel="noopener" data-i18n="lic.buy">Αγορά</a>
           <a class="cta" data-mail href="mailto:ask@arketa.dev?subject=OneOs%20%CE%B3%CE%B9%CE%B1%20%CF%84%CE%B7%CE%BD%20%CE%B5%CF%80%CE%B9%CF%87%CE%B5%CE%AF%CF%81%CE%B7%CF%83%CE%AE%20%CE%BC%CE%BF%CF%85&amp;body=%CE%A4%CE%B9%20%CE%BA%CE%AC%CE%BD%CE%B5%CE%B9%20%CE%B7%20%CE%B5%CF%80%CE%B9%CF%87%CE%B5%CE%AF%CF%81%CE%B7%CF%83%CE%AE%20%CE%BC%CE%BF%CF%85%3A%0A%0A%CE%A4%CE%B9%20%CF%80%CE%B1%CF%81%CE%B1%CE%BA%CE%BF%CE%BB%CE%BF%CF%85%CE%B8%CF%8E%20%CF%83%CE%AE%CE%BC%CE%B5%CF%81%CE%B1%3A%0A" data-i18n="contact.cta">Ρωτήστε για την επιχείρησή σας</a>
         </article>
@@ -323,8 +323,8 @@
       <div class="faq">
         <details><summary data-i18n="faq.1.q">Πρέπει να έχω τεχνικές γνώσεις;</summary><p data-i18n="faq.1.a">Όχι: το στήνουμε και το φροντίζουμε εμείς.</p></details>
         <details><summary data-i18n="faq.6.q">Συνδέεται με το πρόγραμμα που χρησιμοποιώ;</summary><p data-i18n="faq.6.a">Πείτε μας ποιο είναι. Τι θα συνδεθεί το συμφωνούμε γραπτά.</p></details>
-        <details><summary data-i18n="faq.2.q">Τι χρειάζεται για να τρέξει;</summary><p data-i18n="faq.2.a">Τα δεδομένα που στέλνουν οι διαδικτυακές υπηρεσίες χρειάζονται δικό σας cloud server που μένει πάντα ανοιχτός, με διεύθυνση στο διαδίκτυο (HTTPS), με Linux ή macOS (όχι ακόμη Windows) και Docker. Μια εγκατάσταση στο γραφείο σας λειτουργεί χωρίς αυτά τα δεδομένα.</p></details>
-        <details><summary data-i18n="faq.3.q">Πώς γίνονται οι ενημερώσεις;</summary><p data-i18n="faq.3.a">Με το κουμπί «Update now», όπου το επιτρέπει η εγκατάσταση· αλλιώς η νέα έκδοση εγκαθίσταται στον server σας. Οι μεγάλες αναβαθμίσεις εγκαθίστανται χωριστά. Οι ενημερώσεις περιλαμβάνονται στη μηνιαία φροντίδα.</p></details>
+        <details><summary data-i18n="faq.2.q">Τι χρειάζεται για να τρέξει;</summary><p data-i18n="faq.2.a">Δικό σας cloud server που μένει πάντα ανοιχτός, με διεύθυνση στο διαδίκτυο (HTTPS), με Linux και Docker. Το εγκαθιστούμε εκεί εμείς· εσείς δεν πληκτρολογείτε καμία εντολή.</p></details>
+        <details><summary data-i18n="faq.3.q">Πώς γίνονται οι ενημερώσεις;</summary><p data-i18n="faq.3.a">Με το κουμπί «Update now», όπου το επιτρέπει η εγκατάσταση· αλλιώς εγκαθιστούμε εμείς τη νέα έκδοση στον server σας. Τις μεγάλες αναβαθμίσεις τις εγκαθιστούμε χωριστά. Οι ενημερώσεις περιλαμβάνονται στη μηνιαία φροντίδα.</p></details>
         <details><summary data-i18n="faq.4.q">Επιστροφές και υποστήριξη;</summary><p data-i18n="faq.4.a">Γράφονται στο συμβόλαιό σας.</p></details>
         <details><summary data-i18n="faq.5.q">Τι γίνεται με τα δεδομένα και το GDPR;</summary><p data-i18n="faq.5.a">Τα δεδομένα της επιχείρησής σας μένουν στον server σας. Αν μας γράψετε, χρησιμοποιούμε το email σας για να σας απαντήσουμε.</p></details>
       </div>

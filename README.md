@@ -1,4 +1,4 @@
-# OneOs — your business on one screen, on your own server
+# OneOs — your business in one place, on your own server
 
 By [arketa](https://arketa.dev/en).
 
