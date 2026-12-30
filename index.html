@@ -70,7 +70,7 @@
     <section class="values" aria-label="Τι κερδίζετε" data-i18n-aria="val.aria">
       <div class="value">
         <b data-i18n="val.1.title">Η μέρα με μια ματιά</b>
-        <span data-i18n="val.1.desc">Ανοίγετε και βλέπετε τι γίνεται σήμερα, πόσα χρήματα μπήκαν και τι θέλει προσοχή.</span>
+        <span data-i18n="val.1.desc">Ανοίγετε και βλέπετε τι μπήκε τις τελευταίες 7, 30 ή 90 ημέρες και πώς συγκρίνεται με πριν.</span>
       </div>
       <div class="value">
         <b data-i18n="val.2.title">Μένει δικό σας</b>
@@ -287,7 +287,7 @@
         <picture><source media="(max-width: 600px)" srcset="./previews/data-el-phone.png" width="780" height="1470"><img class="shot-el" src="./previews/data-el.png" alt="Η σελίδα «Δεδομένα»: πλήθος και άθροισμα πληρωμών με τη μεταβολή σε σχέση με την προηγούμενη περίοδο και γράφημα ανά ημέρα" data-i18n-alt="data.alt" width="1440" height="960" loading="lazy"></picture>
         <picture><source media="(max-width: 600px)" srcset="./previews/data-en-phone.png" width="780" height="1374"><img class="shot-en" src="./previews/data-en.png" alt="Η σελίδα «Δεδομένα»: πλήθος και άθροισμα πληρωμών με τη μεταβολή σε σχέση με την προηγούμενη περίοδο και γράφημα ανά ημέρα" data-i18n-alt="data.alt" width="1440" height="960" loading="lazy"></picture>
       </div>
-      <p class="fine" data-i18n="data.note">Η πραγματική σελίδα του προγράμματος, με φανταστικά δεδομένα. Χρειάζεται λογισμικό ή αυτοματισμό (π.χ. n8n) που στέλνει κάθε εγγραφή σε μια διεύθυνση ως απλό (επίπεδο) JSON με τύπο (type) και κωδικό (id). Τα webhooks υπηρεσιών όπως το Stripe πρέπει πρώτα να μετατραπούν. Το OneOs χρειάζεται επίσης δικό σας server που μένει πάντα ανοιχτός, με διεύθυνση στο διαδίκτυο (HTTPS). Οι εγγραφές μένουν σε αυτόν τον server.</p>
+      <p class="fine" data-i18n="data.note">Η πραγματική σελίδα του προγράμματος, με φανταστικά δεδομένα. Χρειάζεται λογισμικό ή αυτοματισμό (π.χ. n8n) που στέλνει κάθε εγγραφή σε μια διεύθυνση ως απλό (επίπεδο) JSON με τύπο (type) και κωδικό (id). Τα webhooks υπηρεσιών όπως το Stripe πρέπει πρώτα να μετατραπούν. Τα δεδομένα που στέλνουν οι διαδικτυακές υπηρεσίες χρειάζονται δικό σας cloud server που μένει πάντα ανοιχτός, με διεύθυνση στο διαδίκτυο (HTTPS), με Linux ή macOS (όχι ακόμη Windows) και Docker. Μια εγκατάσταση στο γραφείο σας λειτουργεί χωρίς αυτά τα δεδομένα. Οι εγγραφές μένουν σε αυτόν τον server.</p>
     </section>
 
     <section id="licences" class="block" aria-labelledby="lic-h">
@@ -312,7 +312,7 @@
           <a class="cta" data-mail href="mailto:ask@arketa.dev?subject=OneOs%20%CE%B3%CE%B9%CE%B1%20%CF%84%CE%B7%CE%BD%20%CE%B5%CF%80%CE%B9%CF%87%CE%B5%CE%AF%CF%81%CE%B7%CF%83%CE%AE%20%CE%BC%CE%BF%CF%85&amp;body=%CE%A4%CE%B9%20%CE%BA%CE%AC%CE%BD%CE%B5%CE%B9%20%CE%B7%20%CE%B5%CF%80%CE%B9%CF%87%CE%B5%CE%AF%CF%81%CE%B7%CF%83%CE%AE%20%CE%BC%CE%BF%CF%85%3A%0A%0A%CE%A4%CE%B9%20%CF%80%CE%B1%CF%81%CE%B1%CE%BA%CE%BF%CE%BB%CE%BF%CF%85%CE%B8%CF%8E%20%CF%83%CE%AE%CE%BC%CE%B5%CF%81%CE%B1%3A%0A" data-i18n="contact.cta">Ρωτήστε για την επιχείρησή σας</a>
         </article>
       </div>
-      <p class="fine" data-i18n="lic.task">Μεμονωμένη εργασία συντήρησης (έως περίπου 3 ώρες): 150 € σταθερή τιμή, χωρίς ΦΠΑ. Οι σελίδες κατά παραγγελία κοστολογούνται ξεχωριστά.</p>
+      <p class="fine" data-i18n="lic.task">Μεμονωμένη εργασία συντήρησης (έως περίπου 3 ώρες): 150 € σταθερή τιμή, χωρίς ΦΠΑ. Οι σελίδες κατά παραγγελία κοστολογούνται ξεχωριστά. Νέες συνδέσεις αργότερα είναι ξεχωριστή εργασία.</p>
       <p class="fine" data-i18n="contact.note">Στείλτε δύο γραμμές: τι κάνετε και τι παρακολουθείτε σήμερα.</p>
     </section>
 
@@ -323,7 +323,7 @@
       <div class="faq">
         <details><summary data-i18n="faq.1.q">Πρέπει να έχω τεχνικές γνώσεις;</summary><p data-i18n="faq.1.a">Όχι: το στήνουμε και το φροντίζουμε εμείς.</p></details>
         <details><summary data-i18n="faq.6.q">Συνδέεται με το πρόγραμμα που χρησιμοποιώ;</summary><p data-i18n="faq.6.a">Πείτε μας ποιο είναι. Τι θα συνδεθεί το συμφωνούμε γραπτά.</p></details>
-        <details><summary data-i18n="faq.2.q">Τι χρειάζεται για να τρέξει;</summary><p data-i18n="faq.2.a">Έναν υπολογιστή ή server που μένει ανοιχτός, με Linux ή macOS (όχι ακόμη Windows) και Docker. Για πρόσβαση από το διαδίκτυο χρειάζεται και διεύθυνση (domain).</p></details>
+        <details><summary data-i18n="faq.2.q">Τι χρειάζεται για να τρέξει;</summary><p data-i18n="faq.2.a">Τα δεδομένα που στέλνουν οι διαδικτυακές υπηρεσίες χρειάζονται δικό σας cloud server που μένει πάντα ανοιχτός, με διεύθυνση στο διαδίκτυο (HTTPS), με Linux ή macOS (όχι ακόμη Windows) και Docker. Μια εγκατάσταση στο γραφείο σας λειτουργεί χωρίς αυτά τα δεδομένα.</p></details>
         <details><summary data-i18n="faq.3.q">Πώς γίνονται οι ενημερώσεις;</summary><p data-i18n="faq.3.a">Με το κουμπί «Update now», όπου το επιτρέπει η εγκατάσταση· αλλιώς η νέα έκδοση εγκαθίσταται στον server σας. Οι μεγάλες αναβαθμίσεις εγκαθίστανται χωριστά. Οι ενημερώσεις περιλαμβάνονται στη μηνιαία φροντίδα.</p></details>
         <details><summary data-i18n="faq.4.q">Επιστροφές και υποστήριξη;</summary><p data-i18n="faq.4.a">Γράφονται στο συμβόλαιό σας.</p></details>
         <details><summary data-i18n="faq.5.q">Τι γίνεται με τα δεδομένα και το GDPR;</summary><p data-i18n="faq.5.a">Τα δεδομένα της επιχείρησής σας μένουν στον server σας. Αν μας γράψετε, χρησιμοποιούμε το email σας για να σας απαντήσουμε.</p></details>
