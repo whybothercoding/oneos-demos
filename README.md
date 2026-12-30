@@ -2,7 +2,7 @@
 
 By [arketa](https://arketa.dev/en).
 
-Software for your daily work: appointments or orders, money, and what needs attention. With our set-up, we connect it to your systems and install it for you.
+Software for your daily work: appointments or orders, money, and what needs attention. We install it, connect it to your systems and look after it.
 
 **[See it and try it →](https://whybothercoding.github.io/oneos-demos/)**
 
@@ -15,4 +15,4 @@ Software for your daily work: appointments or orders, money, and what needs atte
 | Field service | [Helios Field Ops](https://whybothercoding.github.io/oneos-demos/field-ops/) |
 | E-commerce | [Veloce Commerce](https://whybothercoding.github.io/oneos-demos/commerce/) |
 
-The demos use made-up data and are in English; the program comes in Greek and English, chosen when it is installed.
+The demos use made-up data and are in English; the program comes in Greek, English and German, chosen when it is installed.
